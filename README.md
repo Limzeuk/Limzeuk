@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://www.limgeek.com" title="Personal website"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-website-dark.svg" /><img src="./assets/button-website-light.svg" alt="WEBSITE" height="37" /></picture></a>
   &nbsp;
-  <a href="mailto:Hello@limgeek.com" title="Email"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-email-dark.svg" /><img src="./assets/button-email-light.svg" alt="EMAIL" height="37" /></picture></a>
+  <a href="mailto:Hello2026@limgk.com" title="Email"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-email-dark.svg" /><img src="./assets/button-email-light.svg" alt="EMAIL" height="37" /></picture></a>
 </p>
 
 <p align="center">
