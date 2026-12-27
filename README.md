@@ -9,8 +9,6 @@
 <p align="center">
   <a href="https://www.limgeek.com" title="Personal website"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-website-dark.svg" /><img src="./assets/button-website-light.svg" alt="WEBSITE" height="37" /></picture></a>
   &nbsp;
-  <a href="https://github.com/Limzeuk" title="GitHub profile"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-github-dark.svg" /><img src="./assets/button-github-light.svg" alt="GITHUB" height="37" /></picture></a>
-  &nbsp;
   <a href="mailto:Hello@limgeek.com" title="Email"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/button-email-dark.svg" /><img src="./assets/button-email-light.svg" alt="EMAIL" height="37" /></picture></a>
 </p>
 
